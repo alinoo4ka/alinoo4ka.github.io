@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кликер с топом</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg"></div>
+
+  <main class="container">
+    <h1>⚡ Кликер</h1>
+
+    <div class="nick-box">
+      <input id="nickname" type="text" maxlength="14" placeholder="Твой ник">
+      <button id="saveNick">OK</button>
+    </div>
+
+    <div class="score-box">
+      <div class="score" id="score">0</div>
+      <div class="sub">кликов · <span id="perClick">1</span> за клик</div>
+      <div class="combo" id="combo"></div>
+    </div>
+
+    <button id="clickBtn" class="click-btn" aria-label="Клик">
+      <span>👆</span>
+    </button>
+
+    <div class="shop">
+      <button id="upgrade" class="upgrade">
+        Улучшить клик (+1) — <b id="upgradeCost">50</b>
+      </button>
+      <button id="autoBtn" class="upgrade">
+        Автокликер (+1/сек) — <b id="autoCost">100</b>
+      </button>
+    </div>
+
+    <section class="leaderboard">
+      <h2>🏆 Топ игроков</h2>
+      <ol id="top"></ol>
+      <p class="mode" id="mode"></p>
+    </section>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
